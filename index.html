@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" >
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bookmark</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- * ### Font Awesome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- * ### Bootstrap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- * ### Main Style Sheet -->
+    <link rel="stylesheet" href="./css/main.css" />
+        
+    </head>
+    <body>
+     <section>
+  <div class="container pt-4">
+   <div class="div d-flex justify-content-center"> <h1 class="box text-center my-4 mt-5 mb-5"><span>Bookmarker</span></h1></div>
+
+    <hr class="dotted-line mt-3">
+
+    <h2 class="gradient-text text-center my-4 h4 pt-1">
+      <i class="fa-solid fa-bookmark"></i>
+      Bookmark your favorite sites
+      <i class="fa-solid fa-bookmark"></i>
+    </h2>
+
+    <form class="pt-1" onsubmit="event.preventDefault(); submit();">
+      <!-- Site Name -->
+      <div class="form pb-0 mb-0">
+        <label for="bookmarkName" class="pb-2 ps-1 fw-bold">
+          <i class="fa-solid fa-book-bookmark"></i> Site Name
+        </label>
+        <input
+          type="text"
+          class="form-control"
+          id="bookmarkName"
+          placeholder="Bookmark Name"
+          autocomplete="off"
+          
+        />
+        <p class="error invisible mb-0">
+          * Must contain at least 3 characters (letters, numbers, or underscore only)
+        </p>
+      </div>
+
+      <!-- Website URL -->
+      <div class="form mb-3">
+        <label for="websiteUrl" class="pb-2 ps-1 fw-bold">
+          <i class="fa-solid fa-link"></i> Site URL
+        </label>
+        <input
+          type="text"
+          class="form-control"
+          id="websiteUrl"
+          placeholder="Website URL"
+          autocomplete="off"
+          
+        />
+        <p class="error invisible">
+          * Must be a valid URL (e.g., https://example.com)
+        </p>
+      </div>
+
+      <!-- Submit Button -->
+     <div class="div d-flex justify-content-center "> <button type="button" class="btn btn-primary px-5" onclick="submit()">Submit</button></div>
+    </form>
+
+    <hr class="dotted-line mt-4">
+  </div>
+
+  <!-- Table -->
+  <div class="container my-4">
+    <table class="table text-center align-middle">
+      <thead>
+        <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody">
+        </tbody>
+    </table>
+  </div>
+</section>
+
+       
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+        
+    </body>
+    </html>
+
+
+
+        

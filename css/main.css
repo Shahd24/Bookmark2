@@ -1,0 +1,126 @@
+body{
+    background-color:#F7ECDE;
+    font-family: "PT Sans Caption", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h1{
+    font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+z-index: 1;
+position: relative;
+ 
+}
+.box {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 4px;
+  line-height: 1;
+  font-size: 50px; 
+  text-align: center;
+}
+
+.box::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 35%;                
+  background: #FEC260;        
+  transition: height 0.70s cubic-bezier(.2,.9,.2,1); 
+  z-index: 0;         
+}
+.box > span {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+ 
+}
+
+.box:hover::before,
+.box:focus-within::before {
+  height: 85%;
+}
+
+h2{
+      font-family: "Righteous", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+
+.gradient-text {
+  background: linear-gradient(to right, #37b45a , #b3ac49fd 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; 
+  font-weight: bold;
+}
+
+.form-control:focus{
+    box-shadow :0 0 0 0.25rem rgba(253, 154, 40, 0.267);
+    border-color: orange;
+}
+.btn{
+    background-color: #ca6042;
+    border: none;
+}
+.btn:hover{
+    background-color: #BB4120;
+}
+
+.dotted-line {
+  border: none;
+  border-top: 2px dotted rgb(0, 0, 0);
+  width: 100%;
+}
+
+.table {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.table th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.table td button {
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btnn {
+  background-color:#a1b831 ;
+  color:white;
+}
+
+.btnnn {
+  background-color: #e02b40;
+}
+
+.btnn:hover {
+  background-color: #8A9E23;
+   color: white;
+}
+
+.btnnn:hover {
+  background-color: #ca2539;
+  color: white;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+}
